@@ -1,0 +1,14 @@
+{
+  "name": "IQRA Free Digital Library",
+  "short_name": "IQRA",
+  "description": "Download every book completely free — fast multi-page library built for mobile readers.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#1B0A14",
+  "theme_color": "#1B0A14",
+  "orientation": "portrait-primary",
+  "icons": [
+    { "src": "images/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "images/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

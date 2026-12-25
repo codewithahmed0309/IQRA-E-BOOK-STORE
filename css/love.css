@@ -1,0 +1,15 @@
+/* Love theme layer, loaded last */
+body { background-image: radial-gradient(60rem 40rem at 85% -5%, rgba(255,122,154,.16), transparent 70%), radial-gradient(50rem 35rem at -10% 60%, rgba(190,36,84,.14), transparent 70%); background-attachment: fixed; }
+.hero__scrim { background: linear-gradient(100deg, var(--bg-canvas) 25%, color-mix(in srgb, var(--bg-canvas) 70%, transparent)); }
+.hero__title { font-style: italic; text-wrap: balance; }
+.btn--primary { background: linear-gradient(135deg, #ff9db4, #ff6f91); color: #2a0714; box-shadow: 0 8px 22px rgba(255,111,145,.3); }
+.book-card { border-radius: 20px; transition: transform .25s, box-shadow .25s; }
+.book-card:hover, .book-card:focus-within { transform: translateY(-6px); box-shadow: 0 18px 40px rgba(255,111,145,.22); }
+#featured-shelf.shelf { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 150px), 1fr)); gap: 1rem; overflow: visible; }
+.love-notes { padding: 4rem 0 5rem; text-align: center; }
+.love-notes__heart { width: 56px; fill: none; stroke: var(--accent-gold); stroke-width: 3; stroke-linecap: round; stroke-dasharray: 220; animation: draw 2s ease forwards; }
+.love-notes h2 { font: italic 600 clamp(1.8rem, 5vw, 3.2rem)/1.2 var(--font-display); max-width: 18ch; margin: 1rem auto 2.5rem; text-wrap: balance; }
+.love-notes__list { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: 2rem; }
+.love-notes blockquote { margin: 0; padding-top: 1.25rem; border-top: 1px solid var(--border-gold); color: var(--text-secondary); font: italic 1.1rem/1.7 var(--font-reader, Georgia), serif; }
+@keyframes draw { from { stroke-dashoffset: 220; } to { stroke-dashoffset: 0; } }
+@media (prefers-reduced-motion: reduce) { .love-notes__heart { animation: none; } .book-card { transition: none; } }

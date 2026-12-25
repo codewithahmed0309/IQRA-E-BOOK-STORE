@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#1B0A14">
+  <meta name="description" content="Browse the full IQRA Free Digital Library. Search, filter by category, sort, and download every book free.">
+  <title>Library Catalog — IQRA Free E-Library</title>
+  <link rel="icon" type="image/svg+xml" href="images/icon.svg">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script>document.documentElement.setAttribute('data-theme', localStorage.getItem('iqra_theme') || 'dark');</script>
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link rel="stylesheet" href="css/love.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to catalog</a>
+  <header id="site-header"></header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <div class="section-eyebrow">100% Free Access</div>
+        <h1 class="page-hero__title">Library Catalog</h1>
+        <p class="page-hero__sub">Every title is open to read directly in your browser or download for offline study — no accounts, no charges.</p>
+      </div>
+    </section>
+
+    <div class="container">
+      <div class="controls-bar">
+        <div class="controls-top">
+          <div class="search-field">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+            <input type="search" id="lib-search" placeholder="Search by title, author, tag, or topic..." autocomplete="off" aria-label="Search library">
+          </div>
+          <div class="controls-right">
+            <select class="select-field" id="lib-sort" aria-label="Sort books">
+              <option value="featured">Sort: Featured</option>
+              <option value="rating">Sort: Highest Rated</option>
+              <option value="title">Sort: A – Z</option>
+              <option value="pages">Sort: Longest First</option>
+              <option value="newest">Sort: Newest</option>
+            </select>
+            <button type="button" class="icon-btn" id="lib-layout-toggle" aria-label="Switch to list view"></button>
+          </div>
+        </div>
+
+        <div class="chip-row" id="lib-chips" role="group" aria-label="Filter by category"></div>
+      </div>
+
+      <div class="results-info" id="lib-results-info"></div>
+      <div class="book-grid" id="lib-grid"></div>
+    </div>
+  </main>
+
+  <footer id="site-footer"></footer>
+  <nav id="mobile-nav"></nav>
+
+  <script type="module" src="js/pages/library.js"></script>
+</body>
+</html>
